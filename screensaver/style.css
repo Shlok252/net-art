@@ -1,0 +1,42 @@
+body {
+background: #111;
+text-align: center;
+padding-top: 100px;
+transition: background 1s;
+}
+h1 {
+color: white;
+font-size: 20px;
+font-family: monospace;
+transition: opacity 1s;
+}
+.bar {
+display: inline-block;
+width: 50px;
+height: 200px;
+margin: 20px;
+}
+.green {
+background: #3dffa0;
+}
+.red {
+background: #ff4d6a;
+}
+body:hover {
+background: #0a2a1a;
+}
+body:hover h1 {
+opacity: 0;
+}
+body:hover .bar {
+animation: bounce 1.5s infinite alternate;
+}
+body:hover .red {
+  animation-delay: 0.5s;
+}
+
+@keyframes bounce 
+{
+from { transform: scaleY(0.3); }
+to { transform: scaleY(1.2); }
+}
