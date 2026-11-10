@@ -1,0 +1,100 @@
+body {
+  background-color: #f4f1ea;
+  color: #111111;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+}
+.topbar {
+  background-color: #111111;
+  color: #f4f1ea;
+  font-family: "Courier New", monospace;
+  letter-spacing: 2px;
+  padding: 8px 20px;
+}
+
+header {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px 20px 20px;
+  border-bottom: 4px double #111111;
+}
+
+.kicker {
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  color: #5c5c5c;
+  margin: 0;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin: 10px 0;
+}
+
+.curator {
+  font-style: italic;
+  margin: 0;
+}
+
+.statement,
+.works {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-family: "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 16px;
+  border-bottom: 1px solid #111111;
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+
+.work {
+  border-top: 1px solid #111111;
+  padding: 25px 0;
+}
+
+.work img {
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid #111111;
+}
+
+.label {
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  background-color: #ffd60a;
+  display: inline-block;
+  padding: 2px 8px;
+  margin-bottom: 0;
+}
+
+h3 {
+  font-size: 26px;
+  margin: 5px 0;
+}
+
+.artist {
+  font-style: italic;
+  color: #5c5c5c;
+  margin-top: 0;
+}
+
+/* Links */
+a {
+  color: #111111;
+  font-family: "Courier New", monospace;
+}
+
+a:hover {
+  background-color: #ffd60a;
+}
