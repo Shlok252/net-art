@@ -1,0 +1,31 @@
+body {
+margin: 0;
+height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+font-family: Georgia, serif;
+background-color: lightblue;
+color: darkslategray;
+}
+h1 {
+font-size: 32px;
+}
+body.party {
+background-color: hotpink;
+color: yellow;
+font-family: "Comic Sans MS", cursive;
+}
+body.party h1 {
+font-size: 70px;
+}
+body.party p {
+font-size: 30px;
+}
+body.party button {
+font-size: 24px;
+background-color: yellow;
+border-radius: 30px;
+}
