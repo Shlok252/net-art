@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  border-bottom: 2px solid;
+}
+
+a {
+  color: inherit;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.ticker {
+  background-color: black;
+  border-bottom: 2px solid;
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ticker span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 25s linear infinite;
+}
+
+@keyframes scroll {
+  to { transform: translateX(-100%); }
+}
+
+.banner {
+  font-weight: bold;
+  text-align: center;
+  border: 2px solid;
+  padding: 10px;
+}
+
+.box {
+  border: 2px solid;
+  padding: 10px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  border: 2px solid;
+  margin-bottom: 20px;
+}
+body.stage1 { background-color: #08140d; color: #2ecc71; }
+body.stage2 { background-color: #0c140a; color: #8bd43a; }
+body.stage3 { background-color: #14140a; color: #e0b72a; }
+body.stage4 { background-color: #171008; color: #f08a24; }
+body.stage5 { background-color: #190b0a; color: #ff5a3c; }
+body.stage6 { background-color: #1c0505; color: #ff4d4d; }
+
+.stage1 a:hover, .stage2 a:hover, .stage3 a:hover { background-color: #ff4d3a; color: black; }
+.stage4 a:hover, .stage5 a:hover, .stage6 a:hover { background-color: #2ecc71; color: black; }
+
+.stage4 h1 { margin-left: 10px; }
+.stage5 h1 { margin-left: 20px; }
+.stage6 h1 { margin-left: 30px; transform: rotate(-2deg); }
