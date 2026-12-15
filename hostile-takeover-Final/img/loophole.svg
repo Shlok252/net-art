@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: a company certificate with a seal and a 99 cent price">
+<rect width="600" height="400" fill="#101010"/>
+<g font-family="Courier New, monospace" text-anchor="middle">
+<rect x="90" y="60" width="420" height="280" fill="#f4f1ea"/>
+<rect x="106" y="76" width="388" height="248" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="114" y="84" width="372" height="232" fill="none" stroke="#111" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="300" y="130" font-size="22" font-weight="bold" fill="#111">CERTIFICATE OF INCORPORATION</text>
+<text x="300" y="158" font-size="14" fill="#555">OFFSHORE COMPANY No. 000000</text>
+<g stroke="#999" stroke-width="3"><line x1="150" y1="190" x2="450" y2="190"/><line x1="150" y1="212" x2="450" y2="212"/><line x1="150" y1="234" x2="380" y2="234"/></g>
+<circle cx="190" cy="285" r="30" fill="#e63946"/><circle cx="190" cy="285" r="22" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+<circle cx="190" cy="280" r="6" fill="#f4f1ea"/><rect x="187" y="282" width="6" height="14" fill="#f4f1ea"/>
+<g transform="rotate(-9 420 280)"><rect x="340" y="250" width="160" height="56" fill="#ffd60a"/><text x="420" y="291" font-size="34" font-weight="bold" fill="#101010">99&#162;</text></g>
+</g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: a loop from ad click to money to share purchase and back to ad">
+<rect width="600" height="400" fill="#101010"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2ec27e"/></marker></defs>
+<g font-family="Courier New, monospace" text-anchor="middle">
+<g fill="none" stroke="#2ec27e" stroke-width="4" marker-end="url(#a)">
+<path d="M215 120 Q300 70 385 120"/><path d="M430 170 Q470 250 400 300"/><path d="M345 330 Q300 360 255 330"/><path d="M200 300 Q130 250 170 170"/></g>
+<rect x="130" y="95" width="120" height="70" fill="#f4f1ea"/><text x="190" y="122" font-size="13" fill="#555">Sponsored</text><text x="190" y="148" font-size="22" font-weight="bold" fill="#111">AD CLICK</text>
+<circle cx="450" cy="130" r="42" fill="#ffd60a"/><text x="450" y="146" font-size="44" font-weight="bold" fill="#101010">$</text>
+<rect x="360" y="290" width="110" height="60" fill="#1d6fe0"/><path d="M375 335 l22 -18 l16 10 l40 -24" fill="none" stroke="#f4f1ea" stroke-width="5"/><text x="415" y="308" font-size="12" fill="#f4f1ea">SHARES</text>
+<rect x="130" y="290" width="120" height="60" fill="#e63946"/><text x="190" y="327" font-size="20" font-weight="bold" fill="#f4f1ea">EATS ITSELF</text>
+<text x="300" y="210" font-size="30" fill="#f4f1ea">&#8734;</text>
+</g></svg>

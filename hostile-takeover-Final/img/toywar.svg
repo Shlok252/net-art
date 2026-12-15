@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: stacked toy blocks beside a legal document stamped dropped">
+<rect width="600" height="400" fill="#101010"/>
+<g font-family="Courier New, monospace">
+<rect x="70" y="250" width="90" height="90" fill="#e63946"/>
+<rect x="160" y="250" width="90" height="90" fill="#ffd60a"/>
+<rect x="115" y="160" width="90" height="90" fill="#1d6fe0"/>
+<rect x="150" y="70" width="90" height="90" fill="#2ec27e" transform="rotate(14 195 115)"/>
+<g fill="#101010"><circle cx="115" cy="295" r="8"/><circle cx="205" cy="295" r="8"/><circle cx="160" cy="205" r="8"/></g>
+<rect x="340" y="60" width="200" height="270" fill="#f4f1ea"/>
+<g stroke="#999" stroke-width="3"><line x1="362" y1="100" x2="518" y2="100"/><line x1="362" y1="124" x2="518" y2="124"/><line x1="362" y1="148" x2="480" y2="148"/><line x1="362" y1="190" x2="518" y2="190"/><line x1="362" y1="214" x2="500" y2="214"/></g>
+<text x="362" y="86" font-size="14" fill="#111" font-weight="bold">COMPLAINT</text>
+<g transform="rotate(-14 440 270)"><rect x="372" y="244" width="136" height="48" fill="none" stroke="#e63946" stroke-width="5"/><text x="440" y="277" font-size="24" fill="#e63946" text-anchor="middle" font-weight="bold">DROPPED</text></g>
+</g></svg>
